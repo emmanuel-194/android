@@ -1,0 +1,6 @@
+{
+  "name": "Suivi d'Hydratation",
+  "description": "Application de suivi d'hydratation quotidienne avec objectif de 2L, cercle de progression animé et thème sombre turquoise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
